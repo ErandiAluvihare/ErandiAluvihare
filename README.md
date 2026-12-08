@@ -33,7 +33,7 @@
 
 ### 📫 Connect With Me
 - **GitHub:** [ErandiAluvihare](https://github.com/ErandiAluvihare)
-- **LinkedIn:** [Add your LinkedIn profile URL]
+- **LinkedIn:** []
 
 ### ⚡ A Little About Me
 I enjoy learning new technologies, building projects, solving problems, and continuously improving my technical skills.
