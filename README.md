@@ -39,3 +39,18 @@ and retested fixes. I’m currently learning test automation with Selenium.
   <br>
   <img src="https://skillicons.dev/icons?i=spring,tailwind,mysql,postgres,git,github,vscode&theme=dark" alt="Spring Boot, Tailwind CSS, MySQL, PostgreSQL, Git, GitHub, VS Code" />
 </p>
+<p align="center">
+  <img
+    src="https://go-skill-icons.vercel.app/api/icons?i=jira,selenium,latex,overleaf&theme=dark"
+    alt="Jira, Selenium, LaTeX, Overleaf"
+    height="48"
+  />
+</p>
+<h2 align="center">🐍 My Contributions</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
+    <img src="./assets/contributions.svg" alt="Animated snake moving through Erandi's GitHub contributions" width="100%">
+  </picture>
+</p>
