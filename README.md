@@ -1,43 +1,54 @@
-# Hi👋, I'm Erandi Aluvihare
+# Hi, I'm Erandi Aluvihare 👋
 
-🎓 I am an undergraduate student at **Uva Wellassa University**, pursuing a **B.Sc. (Hons) in Computer Science**.
+I'm a final-year Computer Science undergraduate at **Uva Wellassa University, Sri Lanka**.
+I enjoy building web applications and testing the details that matter to users,
+from booking an appointment to leaving feedback after a trip.
 
-💻 I am passionate about technology, software development, and exploring innovative solutions to real-world problems.
+[Projects](#projects) · [Technical skills](#technical-skills) · [Connect](#connect)
 
-### 🌱 Currently Learning
-- Software Quality Assurance and Testing
-- Software Development
-- Machine Learning and Deep Learning
+## Projects
 
-### 💻 Technical Skills
-- **Programming Languages:** Java, Python, JavaScript, React
-- **Frontend:** HTML, CSS, React, Next.js
-- **Database:** MySQL,PostgreSQl
+<details>
+<summary><strong>🌸 Hello Spring</strong> — Fashion e-commerce platform</summary>
+
+I designed interfaces and developed the favorites and appointment-booking features
+so shoppers could save items and schedule in-store visits. I also implemented
+booking confirmations and stock alerts.
+
+**Technologies:** Next.js, Tailwind CSS, Spring Boot, PostgreSQL
+
+</details>
+
+<details>
+<summary><strong>🚗 Safe Drive</strong> — Driver-booking web application</summary>
+
+I built customer and driver dashboards for viewing profiles and trips.
+I also developed the feedback form and PHP APIs that let customers
+review completed trips.
+
+**Technologies:** React, JavaScript, CSS, PHP, MySQL
+
+</details>
+
+<details>
+<summary><strong>🧪 E-commerce Manual Testing</strong> — Personal QA project</summary>
+
+I explored a demo store to identify requirements, designed test scenarios
+and test cases, and carried out functional testing. I documented defects
+and retested fixes.
+
+</details>
+
+## Technical Skills
+
+- **Languages:** Java, Python, JavaScript, PHP
+- **Frontend:** React, Next.js, HTML, CSS, Tailwind CSS
+- **Backend and databases:** Spring Boot, MySQL, PostgreSQL
+- **Testing:** Manual testing, test case design, defect reporting
 - **Tools:** Git, GitHub, VS Code
 
-### 🔭 Currently Working On
-- Developing academic and personal software projects.
-- Improving my programming and problem-solving skills.
-- Exploring practical applications of Machine Learning.
+🌱 Currently learning test automation with **Selenium** and exploring machine learning.
 
-### 👯 Looking to Collaborate On
-- Student projects
-- Open-source projects
-- Software development and testing projects
+## Connect
 
-### 💬 Ask Me About
-- Programming fundamentals
-- Web development
-- Software testing
-- University projects
-
-### 📫 Connect With Me
-- **GitHub:** [ErandiAluvihare](https://github.com/ErandiAluvihare)
-- **LinkedIn:** []
-
-### ⚡ A Little About Me
-I enjoy learning new technologies, building projects, solving problems, and continuously improving my technical skills.
-
----
-
-⭐ *Always learning, always growing!* 🚀
+[Connect with me on LinkedIn](YOUR-LINKEDIN-URL)
