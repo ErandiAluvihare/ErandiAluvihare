@@ -1,54 +1,41 @@
-# Hi, I'm Erandi Aluvihare 👋
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=2200&color=38BDF8&center=true&vCenter=true&width=650&height=75&lines=Hi%2C+I%27m+Erandi+Aluvihare+%F0%9F%91%8B;Welcome+to+my+GitHub+profile%21" alt="Hi, I'm Erandi Aluvihare. Welcome to my GitHub profile!" />
+</p>
 
-I'm a final-year Computer Science undergraduate at **Uva Wellassa University, Sri Lanka**.
-I enjoy building web applications and testing the details that matter to users,
-from booking an appointment to leaving feedback after a trip.
+<p align="center">
+  <strong>Computer Science Undergraduate · Uva Wellassa University, Sri Lanka 🇱🇰</strong>
+  <br>
+  I build web applications and test how they work for the people using them.
+</p>
 
-[Projects](#projects) · [Technical skills](#technical-skills) · [Connect](#connect)
+<p align="center">
+  <a href="https://github.com/ErandiAluvihare?tab=repositories">Explore my repositories ↗</a>
+</p>
 
-## Projects
+---
+
+<h2 align="center">🌸 Featured Project</h2>
+
+<p align="center">
+  <strong>Hello Spring · Smart Fashion E-Commerce Platform</strong>
+  <br>
+  I built features that let shoppers save favorite items, book in-store visits,
+  and receive booking confirmations and stock alerts.
+</p>
 
 <details>
-<summary><strong>🌸 Hello Spring</strong> — Fashion e-commerce platform</summary>
+<summary><strong>🧪 Explore my software testing work</strong></summary>
 
-I designed interfaces and developed the favorites and appointment-booking features
-so shoppers could save items and schedule in-store visits. I also implemented
-booking confirmations and stock alerts.
-
-**Technologies:** Next.js, Tailwind CSS, Spring Boot, PostgreSQL
+I manually tested a demo e-commerce store. I explored its shopping workflows,
+identified requirements, wrote test scenarios and test cases, reported defects,
+and retested fixes. I’m currently learning test automation with Selenium.
 
 </details>
 
-<details>
-<summary><strong>🚗 Safe Drive</strong> — Driver-booking web application</summary>
+<h2 align="center">💻 Languages, Frameworks & Tools</h2>
 
-I built customer and driver dashboards for viewing profiles and trips.
-I also developed the feedback form and PHP APIs that let customers
-review completed trips.
-
-**Technologies:** React, JavaScript, CSS, PHP, MySQL
-
-</details>
-
-<details>
-<summary><strong>🧪 E-commerce Manual Testing</strong> — Personal QA project</summary>
-
-I explored a demo store to identify requirements, designed test scenarios
-and test cases, and carried out functional testing. I documented defects
-and retested fixes.
-
-</details>
-
-## Technical Skills
-
-- **Languages:** Java, Python, JavaScript, PHP
-- **Frontend:** React, Next.js, HTML, CSS, Tailwind CSS
-- **Backend and databases:** Spring Boot, MySQL, PostgreSQL
-- **Testing:** Manual testing, test case design, defect reporting
-- **Tools:** Git, GitHub, VS Code
-
-🌱 Currently learning test automation with **Selenium** and exploring machine learning.
-
-## Connect
-
-[Connect with me on LinkedIn](YOUR-LINKEDIN-URL)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,js,php,html,css,react,nextjs&theme=dark" alt="Java, Python, JavaScript, PHP, HTML, CSS, React, Next.js" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=spring,tailwind,mysql,postgres,git,github,vscode&theme=dark" alt="Spring Boot, Tailwind CSS, MySQL, PostgreSQL, Git, GitHub, VS Code" />
+</p>
